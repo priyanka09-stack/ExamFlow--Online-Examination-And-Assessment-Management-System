@@ -1,4 +1,4 @@
-# 🎓 ExamFlow – Online Examination Management System
+#  ExamFlow – Online Examination Management System
 
 <p align="center">
   A web based application to conduct and manage online examinations.
@@ -6,25 +6,25 @@
 
 ---
 
-## 📌 About the Project
+## About the Project
 
 **ExamFlow** is an Online Examination Management System developed as a Semester 3 project. It provides a platform where faculty members can create exams and manage questions, while students can attend assigned exams and view their results.
 
 The main aim of this project is to make the examination process easier, faster, and more organized.
 
-## ✨ Features
+## Features
 
-- 🔐 User Registration and Login
-- 👥 Role-based access (Admin, Faculty, Student)
-- 📝 Create and manage questions
-- 📅 Create and schedule examinations
-- 📚 Assign exams to students
-- ⏱️ Online exam with a timer
-- ✅ Automatic evaluation of answers
-- 📊 Result and performance analytics
-- 🔄 Live exam submission updates using Socket.IO
+-  User Registration and Login
+-  Role-based access (Admin, Faculty, Student)
+-  Create and manage questions
+-  Create and schedule examinations
+-  Assign exams to students
+-  Online exam with a timer
+-  Automatic evaluation of answers
+-  Result and performance analytics
+-  Live exam submission updates using Socket.IO
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -37,7 +37,7 @@ The main aim of this project is to make the examination process easier, faster, 
 | JWT | Authentication |
 | bcrypt | Password hashing |
 
-## 📸 Screenshots
+##  Screenshots
 
 ### Application Screenshot 1
 
@@ -47,7 +47,7 @@ The main aim of this project is to make the examination process easier, faster, 
 
 ![ExamFlow Screenshot 2](images/image2.png)
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 WD/
@@ -73,7 +73,7 @@ WD/
 └── README.md
 ```
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### 1. Clone the Repository
 
@@ -109,7 +109,7 @@ npm run dev
 
 Open the local URL shown by Vite in your browser.
 
-## 🗄️ Database
+##  Database
 
 The project uses MongoDB with the following main collections:
 
@@ -118,7 +118,7 @@ The project uses MongoDB with the following main collections:
 - Exams
 - Attempts
 
-## 🔮 Future Scope
+##  Future Scope
 
 - Email notifications for scheduled exams
 - More question types
