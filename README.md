@@ -6,6 +6,10 @@
 
 ---
 
+![ExamFlow Screenshot 1](images/image1.png)
+![ExamFlow Screenshot 2](images/image2.png)
+---
+
 ## About the Project
 
 **ExamFlow** is an Online Examination Management System developed as a Semester 3 project. It provides a platform where faculty members can create exams and manage questions, while students can attend assigned exams and view their results.
@@ -37,16 +41,8 @@ The main aim of this project is to make the examination process easier, faster, 
 | JWT | Authentication |
 | bcrypt | Password hashing |
 
-##  Screenshots
 
-### Application Screenshot 1
-
-![ExamFlow Screenshot 1](images/image1.png)
-
-### Application Screenshot 2
-
-![ExamFlow Screenshot 2](images/image2.png)
-
+---
 ##  Project Structure
 
 ```text
