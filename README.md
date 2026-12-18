@@ -7,7 +7,7 @@
 ---
 
 ![ExamFlow Screenshot 1](images/image1.png)
-![ExamFlow Screenshot 2](images/image2.png)
+
 ---
 
 ## About the Project
